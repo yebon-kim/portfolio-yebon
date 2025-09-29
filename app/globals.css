@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* --- shadcn 테마 토큰(미리보기 클래스들이 이 변수들에 의존) --- */
+:root {
+  --background: 255 255 255;
+  --foreground: 10 10 10;
+  --muted-foreground: 74, 74, 74;
+  --accent: 245 245 245;
+  --border: 229 229 229;
+  --point: 0, 167, 142;
+  --dark-point: 44, 62, 80; 
+  --transperant: 255, 255, 255;
+}
+
+/* Tailwind v4에서 토큰을 class로 쓰기 위한 맵핑 */
+.bg-background { background-color: rgb(var(--background)); }
+.text-foreground { color: rgb(var(--foreground)); }
+.text-muted-foreground { color: rgb(var(--muted-foreground)); }
+.hover\:bg-accent:hover { background-color: rgb(var(--accent)); }
+.border { border-color: rgb(var(--border)); }
+
+.bg-muted-foreground { background-color: rgb(var(--muted-foreground)); }
+
+.text-point { color: rgb(var(--point)); }
+.text-dark-point { color: rgb(var(--dark-point)); }
+.bg-point { background-color: rgb(var(--point)); }
+
+
+/* 채워진 점 색상(포인트 레드) */
+.bg-foreground { background-color: rgb(var(--point)); }
+
+/* 빈 점 테두리 색상: 테두리 톤 권장 */
+.ring-border { --tw-ring-color: rgb(var(--border)); }
+/* 더 진하게 보이고 싶으면 아래로 바꿔도 됨: */
+/* .ring-border { --tw-ring-color: rgb(var(--foreground)); } */
